@@ -1,3 +1,4 @@
+= BANNED
 Designed for DECO3500 (Semester2, 2022 UQ) by [8.24]
 = Project Introduction
 Human's desire to seek information is the driving force of social progress. With the development of society, the Internet has become the best social tool to connect people, thus gaining the favor of more teenagers. Social media has provided a lot of convenience in the life of teenagers, it can help users get information more easily and shorten the distance between users.But we found that social media use exacerbated teen-family conflict. Digital media fills teens' spare time, including video games, web surfing and online social networking. Overall, teens' over-reliance on social media had more negative effects than positive effects on family relationships.
