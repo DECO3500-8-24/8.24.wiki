@@ -1,2 +1,6 @@
 ### Team member : 
-Bin Tang   Shiheng Qi  Jiamin Qi  Yingzi Zhuang  Chuyu Liu
+Bin Tang   
+Shiheng Qi  
+Jiamin Qi  
+Yingzi Zhuang  
+Chuyu Liu
