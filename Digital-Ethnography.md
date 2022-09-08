@@ -1,3 +1,4 @@
+## [How I manage my Technology Addiction.]
 https://www.reddit.com/r/nosurf/comments/x8dl6i/how_i_manage_my_technology_addiction/
 * https://scalefusion.com/
 * https://play.google.com/store/apps/details?id=com.teqtic.lockmeout&hl=en_CA&gl=US
