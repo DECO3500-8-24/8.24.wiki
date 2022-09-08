@@ -17,6 +17,8 @@ In what ways would you guide your child to use social media? Are these methods u
 
 What do you think are the advantages or disadvantages of reducing your child's social media use?
 
+How would interactions between members of your family change if your child reduced their use of social media?
+
 ### Children:
 
 How old are you?
@@ -31,3 +33,5 @@ What type of social media do you typically use and how much time do you spend ea
 What is your purpose for using social media? Why?
 
 Have you tried to reduce the amount of time you spend on social media?
+
+How would the interactions between your family members change if you reduced your time using social media?
