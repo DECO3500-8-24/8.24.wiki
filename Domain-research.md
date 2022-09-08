@@ -9,11 +9,15 @@ Ali, R. (2016). Social media and youth in pakistan: Implications on family relat
 https://www.globalmediajournal.com/open-access/social-media-and-youth-in-pakistan-implications-on-family-relations.php?aid=76372
 
 
-### Abstract: 
+**Abstract:**
+
+
 “ Social Networking Sites (SNS) are increasingly becoming a focus of discussion in the academic literature across the globe. The current research was conducted to explore the effects of social media on youth in contemporary Pakistan especially focusing on the change in family relations. Under the paradigm of quantitative research methodology, the researchers used survey method to collect data. Data was collected through a structured questionnaire from 175 Masters level students from the International Islamic University Islamabad who were excessively using SNS. The respondents were selected by using the Random sampling technique and stratified sampling technique. ”
 
 
-### Critique: 
+**Critique:**
+
+
 This article gives useful advice on our topic. (1) Research shows teenagers have a great transition from parent-focused to peer-focused in recent years.This makes teenagers need to spend more time building and maintaining friendships with peers, and in contemporary times, face-to-face social interaction is gradually changing to online interaction through online social media. When teens focus on social media, there is less communication with their parents. If teens' social media use is restricted, they will need to socialize through traditional ways, such as hanging out or playing sports, etc. Most Chinese parents would prefer their teenagers to go out to play rather than stay at home, because they will have more time to final the housework. It will help to reduce their quarrels with teenagers. (2) The research shows in most cases, parents may not know much about teens' online activities. The article mentioned that some parents are skeptical of friends on social media and cannot accept that they can have a positive impact on their children. We will increase the interaction between parents and teens, add a family component to the software and. to reduce the gap between parents and adolescents by educating parents about social media. This method will make it easier to close family relationships and reduce conflicts that arise. (3) The research shows The internet probably wouldn't be a problem if there was enough oversight and making sure they were using it correctly. Some educational social software who encourages and supports their children to learn on the Internet is more easily accepted by parents because this method is considered to be helpful to children by parents. If we design a social media that can communicate with teachers online, it will be more easily accepted by parents, thereby reducing conflicts between families.
 
 ***
