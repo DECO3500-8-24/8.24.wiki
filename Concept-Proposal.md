@@ -17,5 +17,6 @@ The main functions of the application are remote control and time limit, which r
 
 ![Figure 1](https://user-images.githubusercontent.com/111934096/189030198-2d865966-4b19-4ff8-9e2e-161160ed25ff.png)
 
-> > Figure 1
+***
+ Figure 1
 
