@@ -4,7 +4,7 @@
 [Weekly Journal](https://github.com/DECO3500-8-24/8.24/wiki/Journal)
 
 ## Desk Research
-[Literatures](https://github.com/DECO3500-8-24/8.24/wiki/Zotero-Link)
+[Literatures Collection](https://github.com/DECO3500-8-24/8.24/wiki/Zotero-Link)
 
 [Initial Background Research](https://github.com/DECO3500-8-24/8.24/wiki/Domain-research)
 
