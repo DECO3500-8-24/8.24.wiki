@@ -12,3 +12,6 @@
 
 ## Proposal
 [Concept Proposal](https://github.com/DECO3500-8-24/8.24/wiki/Concept-Proposal)
+
+## Prototype
+[Low Fidelity Prototype](https://github.com/DECO3500-8-24/8.24/wiki/Low-Fidelity-Prototype)
