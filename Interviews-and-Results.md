@@ -37,3 +37,5 @@ What is your purpose for using social media? Why?
 Have you tried to reduce the amount of time you spend on social media?
 
 How would the interactions between your family members change if you reduced your time using social media?
+
+## Interview Results
