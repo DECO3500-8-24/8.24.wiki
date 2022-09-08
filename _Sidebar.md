@@ -1,6 +1,6 @@
 # Wiki Contents
 
-##Teams
+## Teams
 [Team Member](https://github.com/DECO3500-8-24/8.24/wiki/Team-Member)
 
 ## Journal
