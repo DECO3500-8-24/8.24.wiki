@@ -7,7 +7,7 @@ Bin Tang is a second-year graduate IT student in Unviersity of Queensland. He ha
 
 **Yingzi Zhuang**
 
-yingzi.zhuan g@uqconncet.edu.au
+yingzi.zhuang@uqconncet.edu.au
 
 I am Yingzi Zhuang from master of interaction design program. It’s my third semester in UQ and I have learned a lot about user research, prototype design and user evaluation. This course will provide me with an excellent opportunity to put everything I've learned over the last year into practise. It's also the first time I've heard of the concept of social&mobile design. I hope to learn more field-specific human-computer interaction methods and technologies in this course to design social mobile products that can adapt to the changing social environment. During the teamwork, I I will be actively involved in the whole design process and mainly take responsibility to the low and high fidelity prototype design with other teammates. 
 
