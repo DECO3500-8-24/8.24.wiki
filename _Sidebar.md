@@ -5,5 +5,7 @@
 
 [Initial Background Research](https://github.com/DECO3500-8-24/8.24/wiki/Domain-research)
 
+[Digital Ethnography](https://github.com/DECO3500-8-24/8.24/wiki/Digital-Ethnography)
+
 ## Proposal
 [Concept Proposal](https://github.com/DECO3500-8-24/8.24/wiki/Concept-Proposal)
