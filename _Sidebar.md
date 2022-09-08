@@ -2,6 +2,7 @@
 
 ## Teams
 [Team Member](https://github.com/DECO3500-8-24/8.24/wiki/Team-Member)
+[Communication Agreement](https://github.com/DECO3500-8-24/8.24/wiki/Communication-Agreement)
 
 ## Journal
 [Weekly Journal](https://github.com/DECO3500-8-24/8.24/wiki/Journal)
