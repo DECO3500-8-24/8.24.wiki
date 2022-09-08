@@ -1,6 +1,7 @@
 # Wiki Contents
 
 ## Research
+[Desk research](https://github.com/DECO3500-8-24/8.24/wiki/Zotero-Link)
 [Initial Background Research](https://github.com/DECO3500-8-24/8.24/wiki/Domain-research)
 
 ## Proposal
