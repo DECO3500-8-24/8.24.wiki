@@ -19,6 +19,8 @@ What do you think are the advantages or disadvantages of reducing your child's s
 
 How would interactions between members of your family change if your child reduced their use of social media?
 
+How do you think technology addiction affects family relationships?
+
 ### Children:
 
 How old are you?
