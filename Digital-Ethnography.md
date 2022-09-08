@@ -6,6 +6,7 @@ https://www.reddit.com/r/nosurf/comments/x8dl6i/how_i_manage_my_technology_addic
 * https://getcoldturkey.com/
 * https://play.google.com/store/apps/details?id=com.aurhe.ap15&hl=en_CA&gl=US
 
+## [how do i pull my family out of social media addiction]
 https://www.reddit.com/r/PanganaySupportGroup/comments/x2yxme/how_do_i_pull_my_family_out_of_social_media/
 
 https://www.reddit.com/r/nosurf/comments/wrtm5c/digital_minimalism_reading_list/
