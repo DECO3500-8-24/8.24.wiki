@@ -1,4 +1,4 @@
-## Interview Questions
+## 1. Interview Questions
 
 ###  Experts:
 Do you have children, how old are your children?
@@ -38,4 +38,4 @@ Have you tried to reduce the amount of time you spend on social media?
 
 How would the interactions between your family members change if you reduced your time using social media?
 
-## Interview Results
+## 2. Interview Results
