@@ -32,6 +32,18 @@ The anti-addiction system is mainly suitable for teenagers aged 16-23. The resea
 ## 4.1	Gantt Chart
 
 <p align="center"> Table 1. Project gantt chart </p>
+<div align=center>
+<img src="https://user-images.githubusercontent.com/111934096/189031350-138c7ac2-c8db-40f3-bb65-c4dec3a89db2.png"/>
+</div>
+
+The Gantt chart is used to manage the project's progress and schedule, making it easy for the team leader and teaching team to keep track of the project. Our project will officially begin in week 6, and the project plan below will detail more detailed weekly tasks.
+
+## 4.2 Detailed Weekly Tasks
+<p align="center"> Table 2. Detailed Task Sheet </p>
+<div align=center>
+<img src="https://user-images.githubusercontent.com/111934096/189031357-111613a0-8273-41cb-84f5-2d5d69484a83.png"/>
+</div>
+
 
 
 
