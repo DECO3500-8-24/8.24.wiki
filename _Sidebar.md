@@ -3,12 +3,15 @@
 ## Journal
 [Weekly Journal](https://github.com/DECO3500-8-24/8.24/wiki/Journal)
 
-## Research
-[Desk Research](https://github.com/DECO3500-8-24/8.24/wiki/Zotero-Link)
+## Desk Research
+[Literatures](https://github.com/DECO3500-8-24/8.24/wiki/Zotero-Link)
 
 [Initial Background Research](https://github.com/DECO3500-8-24/8.24/wiki/Domain-research)
 
 [Digital Ethnography](https://github.com/DECO3500-8-24/8.24/wiki/Digital-Ethnography)
+
+## User Research
+[Interviews and Results](https://github.com/DECO3500-8-24/8.24/wiki/Interviews-and-Results)
 
 ## Proposal
 [Concept Proposal](https://github.com/DECO3500-8-24/8.24/wiki/Concept-Proposal)
