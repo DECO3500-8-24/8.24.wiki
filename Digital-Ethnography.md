@@ -11,3 +11,5 @@ https://www.reddit.com/r/nosurf/comments/wrtm5c/digital_minimalism_reading_list/
 
 https://www.reddit.com/r/nosurf/comments/ve4h0m/an_internet_addicts_manifesto/
 
+https://www.reddit.com/r/nosurf/comments/tdweds/my_advice_if_youd_still_like_to_keep_in_touch/
+
