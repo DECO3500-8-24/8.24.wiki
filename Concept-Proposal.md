@@ -74,6 +74,15 @@ Jiamin Qi is a postgraduate student in Information Technology at the University 
 
 Qi Shiheng is a Master of Information Technology from the University of Queensland. His passion for aesthetic design and software development is the reason why he chose this major. And he never stopped researching on interaction design, algorithm, prototyping. He is good at web front-end development, proficient in HTML, CSS, JavaScript and other front-end web design programs. This course provided him with a good opportunity to observe and interview the real needs of users up close. The knowledge of interaction design and aesthetic design helped him to iteratively design new designs according to the needs of users. But how to design an aesthetic prototype is my difficulty. In the previous design, I often get suggestions for improvement of UI design, so in the design of prototype, I will be more interested in understanding the design plan of UI. In the team, he will actively collect user testing and feedback for team projects, and help the team improve low-fidelity and high-fidelity prototypes based on feedback.
 
+# 6. References
+1.Aghazamani, A. (2010). How Do University Students Spend Their Time On Facebook? An Exploratory Study. 
+2.Bich Diep, P., Minh Phuong, V., Van Chinh, N., Thi Hong Diem, N., & Bao Giang, K. (2021). Health Science Students’ Use of Social Media for Educational Purposes: A Sample from a Medical University in Hanoi, Vietnam. Health Services Insights, 14, 11786329211013549–11786329211013549. https://doi.org/10.1177/11786329211013549 
+3.Muxue, L. (2021). TikTok has upgraded anti-addiction measures for teenagers, and all users under the age of 14 who have real-name authentication will enter teenager mode. http://www.jishuyujiaoyu.com/shichang/12295.html 
+4.Risling, T., Risling, D., & Holtslander, L. (2017). Creating a Social Media Assessment Tool for Family Nursing. Journal of Family Nursing, 23(1), 13–33. https://doi.org/10.1177/1074840716681071 
+5.Valkenburg, P. M., & Peter, J. (2007). Online Communication and Adolescent Well-Being: Testing the Stimulation Versus the Displacement Hypothesis. Journal of Computer-Mediated Communication, 12(4), 1169–1182. https://doi.org/10.1111/j.1083-6101.2007.00368.x 
+6.Butler. (2015). Tuned In, or Tuned Out: How is Technology Affecting Your Family?   https://butler.osu.edu/news/tuned-or-tuned-out-how-technology-affecting-your-family 
+7.The Effects of Social Media on Teenagers.  https://www.newportacademy.com/resources/well-being/effect-of-social-media-on-teenagers/ 
+
 
 
 
