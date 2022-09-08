@@ -9,3 +9,5 @@ https://www.reddit.com/r/PanganaySupportGroup/comments/x2yxme/how_do_i_pull_my_f
 
 https://www.reddit.com/r/nosurf/comments/wrtm5c/digital_minimalism_reading_list/
 
+https://www.reddit.com/r/nosurf/comments/ve4h0m/an_internet_addicts_manifesto/
+
