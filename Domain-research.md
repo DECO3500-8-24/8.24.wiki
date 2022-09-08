@@ -61,7 +61,7 @@ This view changes people's traditional view of social media, it is not only a pl
 
 ***
 
-Tran BX, Huo ng LT, Hin h ND, et al. A st udy on the inuen ce of internet addi c-tion and on line interpe rsonal inue nces on health-rel ated quality of life in y oung Vietnamese. BMC Public Health. 2017;17:138.
+Tran BX, Huo ng LT, Hin h ND, et al. A study on the influence of internet addiction and on-line interpersonal influence on health-related quality of life in y oung Vietnamese. BMC Public Health. 2017;17:138.
 https://www.yourbrainonporn.com/relevant-research-and-articles-about-the-studies/internet-video-game-addiction/a-study-on-the-influence-of-internet-addiction-and-online-interpersonal-influences-on-health-related-quality-of-life-in-young-vietnamese-2017/
 
 ### Abstract: 
