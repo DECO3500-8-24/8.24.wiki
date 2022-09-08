@@ -1,1 +1,9 @@
 https://www.reddit.com/r/nosurf/comments/x8dl6i/how_i_manage_my_technology_addiction/
+* https://scalefusion.com/
+* https://play.google.com/store/apps/details?id=com.teqtic.lockmeout&hl=en_CA&gl=US
+* https://lockbox.pluckeye.net/login
+* https://getcoldturkey.com/
+* https://play.google.com/store/apps/details?id=com.aurhe.ap15&hl=en_CA&gl=US
+
+https://www.reddit.com/r/PanganaySupportGroup/comments/x2yxme/how_do_i_pull_my_family_out_of_social_media/
+
