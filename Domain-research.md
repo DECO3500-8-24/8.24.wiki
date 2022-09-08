@@ -155,6 +155,21 @@ The micro level illustrates small-scale social media use for personal purposes, 
 
 Digital emotional cultures are shaped by the social sharing of emotions constructed by culture and discourse. There are three core features of digital emotional culture: discourse, alignment, and a sense of belonging. Mediated daily communication leads to an emotional exchange that triggers a collective meta-evaluation of mediated events. This communication promotes a sense of belonging, leading to discursive, emotional, and ideological alignment. Consistent with the idea of socio-emotional meta-evaluation, display rules have a normative function because they ensure emotional negotiation, reflection on the appropriateness of emotional exchanges, and, ultimately, coherence. This emotional resonance may occur on an interpersonal or global scale. Positive or negative emotions can be positive or negative, which will have an impact on parent-child relationships, and over-indulgence in social media is digital emotions can also affect real-life real relationships. It is because of social media's ability to trigger people's emotional culture that reducing the amount of time spent on social media to remove oneself from the digital emotional culture is an effective way to get people off social media.
 
+# 3. Conclusion
+Social media is being used by more households for its convenience,it is gradually changing the relationship within the family. Research has shown that overall social media overindulgence has had more negative than positive effects on the relationship between parents and children. Social media is designed to bring people together socially, not alienate families. Therefore, our analysis of the literature further determined that our design space should be to create an anti-addiction application system to control the time family members spend on social media and the quality of their access. When a family member is addicted to social media, the his social media usage time will be limited to the time allowed by other family members. This design is used to prevent teenage abuse of social media and the possible negative effects on the family. For teenagers who have heart disorders or depression that cause little use of social media, The anti-addiction application system guides young people to use social media correctly, and social networking is within the acceptable range of the family. In this way, the quality of social media access can be improved. This regulatory design is a good solution to the tensions between Chinese parents and children that have been exacerbated by the use of social media, it aims to make the family atmosphere more harmonious and friendly.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
