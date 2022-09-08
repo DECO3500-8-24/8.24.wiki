@@ -7,3 +7,5 @@ https://www.reddit.com/r/nosurf/comments/x8dl6i/how_i_manage_my_technology_addic
 
 https://www.reddit.com/r/PanganaySupportGroup/comments/x2yxme/how_do_i_pull_my_family_out_of_social_media/
 
+https://www.reddit.com/r/nosurf/comments/wrtm5c/digital_minimalism_reading_list/
+
