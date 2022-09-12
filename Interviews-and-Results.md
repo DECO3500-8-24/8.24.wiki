@@ -3,19 +3,15 @@
 ###  Experts:
 Do you have children, how old are your children?
 
-How often do you communicate with your child through social media?
+Does your child use social media ? what software?
 
-What types of messages would you pass on to your child through social media?
-
-What type of social media does your child typically use and how much time does it spend each day?
+How much time your child spends on social media each day?
 
 What do you want your child to use social media for? Why?
 
-What effects do you think social media has had on your children?
+How do you think social media affects children and families?
 
-In what ways would you guide your child to use social media? Are these methods useful?
-
-What do you think are the advantages or disadvantages of reducing your child's social media use?
+What methods have you used to help your child use social media correctly? Are these methods useful?
 
 How would interactions between members of your family change if your child reduced their use of social media?
 
