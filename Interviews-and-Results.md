@@ -21,17 +21,16 @@ How do you think technology addiction affects family relationships?
 
 How old are you?
 
-How often do you communicate with your parents through social media?
+What type of social media do you use? How much time do you spend on it each day?
 
-What types of messages would you pass on to parents through social media?
-What types of messages do parents send you through social media? What type of information do you want parents to pass along?
+What do you use social media for?
 
-What type of social media do you typically use and how much time do you spend each day?
+Do you use social media to communicate with parents? What is the content?
 
-What is your purpose for using social media? Why?
+How do you think social media has changed your life?
 
-Have you tried to reduce the amount of time you spend on social media?
+How do you think social media has changed your family?
 
-How would the interactions between your family members change if you reduced your time using social media?
+Do you think the use of social media will have a positive or negative impact on the family? why?
 
 ## 2. Interview Results
