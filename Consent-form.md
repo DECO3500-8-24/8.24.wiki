@@ -16,10 +16,14 @@ The possible risks of participating in this research have been explained to my s
 I understand that my participation is voluntary and I am free to withdraw from this research anytime without needing to provide any explanation, and I would not receive any penalty or bias as a result of my withdrawal. Should I decide to withdraw, I understand that my data will be destroyed and will not be used in the research. 
 
 I understand that data collected for this research will be stored permanently in Github, and all the public will have access to the data. I understand that given the small number of participants, it is not possible to guarantee complete anonymity.
- I consent for my non-identifiable data to be used in future research that is an extension of or related to this project after receiving human research ethics approval.	
+ I consent for my non-identifiable data to be used in future research that is an extension of or related to this project after receiving human research ethics approval.
+	
 YES / NO
- I consent for my non-identifiable data to be used in any future research or shared with external researchers after receiving human research ethics approval.  			
+
+ I consent for my non-identifiable data to be used in any future research or shared with external researchers after receiving human research ethics approval.  
+			
 YES / NO
+
 I understand that this research adheres to the Guidelines of the ethical review process of The University of Queensland and the National Statement on Ethical Conduct in Human Research. I have been provided with contact details of the researcher, as well as UQ Ethics Coordinator.
 
 **Participant signature:** 	BLANK **Date:** BLANK	
