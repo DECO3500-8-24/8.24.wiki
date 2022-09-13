@@ -16,6 +16,8 @@
 [Digital Ethnography](https://github.com/DECO3500-8-24/8.24/wiki/Digital-Ethnography)
 
 ## User Research
+[Particaipant Information Sheet](https://github.com/DECO3500-8-24/8.24/wiki/Particaipant-Information-Sheet)
+
 [Interviews and Results](https://github.com/DECO3500-8-24/8.24/wiki/Interviews-and-Results)
 
 ## Proposal
