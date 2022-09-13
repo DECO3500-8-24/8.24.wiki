@@ -58,3 +58,7 @@ https://github.com/DECO3500-8-24/8.24
 **Who can I contact if I have any concerns about the project?**
 
 You may email [bin.tang1@uqconnect.edu.au](mailto:bin.tang1@uqconnect.edu.au).
+
+**References**
+
+Uq.edu.au. 2022. Forms and resources. [online] Available at: <https://www.uq.edu.au/research/research-support/ethics-integrity-and-compliance/human-ethics/forms-and-resources> [Accessed 13 September 2022].
