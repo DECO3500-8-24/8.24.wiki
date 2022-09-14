@@ -55,7 +55,7 @@ Q7 : Really ? If this could be achieve, it would reduce a lot of problems in fam
 
 Q8 : This may be a serious problem for today’s young people. Maybe many families have the same trouble as me. Social media does bring a lot of convenience, but it will ruin childs lives to indulge in social networks.
 
-### Children:
+### Children
 
 **Participant B**
 
