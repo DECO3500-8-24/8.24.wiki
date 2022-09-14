@@ -36,6 +36,7 @@ Do you think the use of social media will have a positive or negative impact on 
 ## 2. Interview Results
 
 **Anderson Dave **
+
 Q1 : I have a 15 years old boy and a 5 years old girl.
 
 Q2 : He used social media a lot, mainly Instagram and telegram, they have a chat group in telegram.
