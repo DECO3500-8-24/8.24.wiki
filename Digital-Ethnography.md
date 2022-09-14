@@ -26,3 +26,8 @@ https://www.reddit.com/r/nosurf/comments/ve4h0m/an_internet_addicts_manifesto/
 ### [My advice if you'd still like to keep in touch with friends and family and a dumb phone isn't an option]
 https://www.reddit.com/r/nosurf/comments/tdweds/my_advice_if_youd_still_like_to_keep_in_touch/
 
+***
+
+###[My parents are addicted to social media]
+https://www.reddit.com/r/TrueOffMyChest/comments/x2sul0/my_parents_are_addicted_to_social_media/
+
