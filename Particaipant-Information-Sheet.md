@@ -17,7 +17,7 @@ You will be given the Participant Information and Consent Form to sign and you w
 
 **Stroyboard**
 
-Inspiration came from a time when my friend and I were eating at a restaurant in Australia and found that there was a pair of parents eating with their three children, but during most of the meal, only the youngest child was communicating with the parents, and the remaining two It seems like 15-year-olds are only focused on their phones. Parents tried to communicate with them many times, but got no feedback.
+Inspiration came from：Last time, my friend and I were eating at a restaurant, i found that there was a couple eating with their three children, but during most time of the meal, only the youngest child was communicating with the parents. Other seems like 15-year-olds child are only focused on their phones. Parents tried to communicate with them many times, but got no responce
 
 **What is this research about?**
 
