@@ -21,7 +21,7 @@ https://www.reddit.com/r/PanganaySupportGroup/comments/x2yxme/how_do_i_pull_my_f
 
 ***
 
-###[My parents are addicted to social media]
+### [My parents are addicted to social media]
 https://www.reddit.com/r/TrueOffMyChest/comments/x2sul0/my_parents_are_addicted_to_social_media/
 
 We found the addicts are not always children. Some children pointed out that their parents/families members got addicted online. Can the supervision become mutual in our app?
