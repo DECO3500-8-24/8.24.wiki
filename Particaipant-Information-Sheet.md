@@ -15,10 +15,6 @@ Thank you for your interest in participating in this research project. Please re
 If you decide to participate in this research, please keep in mind that your participation is voluntary. If you do not wish to take part, you do not have to. If you decide to take part and later change your mind, you are free to stop at any time, and you would not need to give any explanation for your decision to stop participating. If you choose to stop participating, your data will not be used in the research. 
 You will be given the Participant Information and Consent Form to sign and you will be given a copy to keep. Your decision whether you take part, or not to take part, or to take part and then withdraw, will not affect your relationship with the University of Queensland.
 
-**Stroyboard**
-
-Inspiration came from：Last time, my friend and I were eating at a restaurant, i found that there was a couple eating with their three children, but during most time of the meal, only the youngest child was communicating with the parents. Other seems like 15-year-olds child are only focused on their phones. Parents tried to communicate with them many times, but got no responce
-
 **What is this research about?**
 
 This is a study of the impact of social media on families and is a curriculum design project for the University of Queensland's DECO3500. The project organizer is in 8.24 of the DECO3500 team. The project is currently not receiving any funding.
