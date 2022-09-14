@@ -9,7 +9,8 @@ Pain points:
 Attempts have been made to communicate with children, but this tends to result in arguments.
 Children don't want to lose their social network, but at the same time they lose the ability to communicate with their families.
 
-![1663126089322](https://user-images.githubusercontent.com/89058889/190055485-e0122f44-689d-43c5-9da1-3550e1a99230.jpg)
+![WX20220914-140553@2x](https://user-images.githubusercontent.com/111934096/190057159-e127df97-34eb-492f-9cdc-82d778c3a99e.png)
+
 
 
 # Children:
