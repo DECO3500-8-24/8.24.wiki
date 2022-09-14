@@ -80,6 +80,7 @@ Parents
 * Parents feel that their child's prolonged use of social media is causing a lack of interaction between families.
 * Communication between children and parents is difficult to resolve problems caused by technology addiction.
 * Excessive addiction to social media can lead to greater family conflicts.
+* Parents want to be able to control what their kids browse on social media。
 
 Children
 
@@ -87,4 +88,6 @@ Children
 * Children use social media for the purpose of connecting with classmates or friends.
 * Social media gives children a platform to speak freely.
 * Sometimes children may not notice potential family conflicts.
+* Children replace face-to-face social interaction with online social networking.
+* Children can make more friends on social media, but it can lead to bigger problems.
 
