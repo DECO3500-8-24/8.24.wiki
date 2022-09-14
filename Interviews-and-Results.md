@@ -37,10 +37,17 @@ Do you think the use of social media will have a positive or negative impact on 
 
 **Anderson Dave **
 Q1 : I have a 15 years old boy and a 5 years old girl.
+
 Q2 : He used social media a lot, mainly Instagram and telegram, they have a chat group in telegram.
+
 Q3 : He spends most of his day chatting on Instagram, maybe eight hours or ten hours, I don’t know exactly.
+
 Q4 : I would be more glad if he could pay more attention to the news or study content. But as I know, he just chats with his friends online, something about which girl is hot at school or the games they played. This is useless and wasting time. Social media can be used in further ways. I used it to contact with colleagues about the progress of work. So, I don’t object to his use of social media, but the purpose of using it need tb be controlled. Otherwise, if the using time of social media can be supervise, it will be better.
+
 Q5 : Since he started using social media, our communication gradually decreased, and he began to waste most of his time on phone or computer, he choose to chat with his friends o n social media instead of family activity. My family normally sit together for one - two hours after dinner, we would talk about the funny things that had happened during the daytime. He used to share the new friends met in school or something at soccer match. But now, he returned his room after dinner, we change to use that time to watch TV with his sister, certainly we lost much pleasure. I often worked late and sometimes, when I was ready to go to bed, I could still hear the chatting voice from his room, which annoyed me.
+
 Q6 : My wife and I adopted various methods. At the beginning, we didn’t want to cause conflicts between our families and tried to solve this my chatting. But he didn’t want to hear us, thinking that our suggestions were useless and he could arrange life well. Shorty afterwards, I couldn't stand him wasting his time chatting on the Internet all day and had a big quarrel with him. He was very angry and thought I was violating his freedom, so he went to his friend's house for several days. This makes us very worried, so after the argument, we choose to ignore it because we can't solve it well.
+
 Q7 : Really ? If this could be achieve, it would reduce a lot of problems in family, we might be able to sit after dinner. I can’t imagine this day ever coming.
+
 Q8 : This may be a serious problem for today’s young people. Maybe many families have the same trouble as me. Social media does bring a lot of convenience, but it will ruin childs lives to indulge in social networks.
