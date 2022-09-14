@@ -59,3 +59,6 @@ Q8 : This may be a serious problem for today’s young people. Maybe many famili
 * Parents don't object to their children's social media use, but think it needs to be controlled over time
 * Parents feel that their child's prolonged use of social media is causing a lack of interaction between families
 * Communication between children and parents is difficult to resolve problems caused by technology addiction
+
+* Children believe that using social media is their own freedom
+* Children use social media for the purpose of connecting with classmates or friends
