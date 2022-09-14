@@ -52,3 +52,7 @@ Q6 : My wife and I adopted various methods. At the beginning, we didn’t want t
 Q7 : Really ? If this could be achieve, it would reduce a lot of problems in family, we might be able to sit after dinner. I can’t imagine this day ever coming.
 
 Q8 : This may be a serious problem for today’s young people. Maybe many families have the same trouble as me. Social media does bring a lot of convenience, but it will ruin childs lives to indulge in social networks.
+
+Parents do not oppose children's use of social software, but think that time control is required
+Parents feel that children's prolonged use of social media makes families less fun
+Difficulty in solving problems caused by technology addiction through communication between children and parents
