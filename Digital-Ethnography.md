@@ -44,10 +44,14 @@ Subjective initiative is also vital for children in their future life. Therefore
 ### [My advice if you'd still like to keep in touch with friends and family and a dumb phone isn't an option]
 https://www.reddit.com/r/nosurf/comments/tdweds/my_advice_if_youd_still_like_to_keep_in_touch/
 
+***
+
 ### [I got my phone confiscated recently and I don’t know what to do now.]
 https://www.reddit.com/r/Advice/comments/wb73jz/i_got_my_phone_confiscated_recently_and_i_dont/
 
 ### [fuck quarantine, fuck my parents, fuck everythinghggggg]
 https://www.reddit.com/r/selfharm/comments/g2it6r/fuck_quarantine_fuck_my_parents_fuck/
+
+Simple and rough control is easy to cause children's rebellious psychology, especially for adolescent children
 
 
