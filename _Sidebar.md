@@ -22,6 +22,8 @@
 
 [Interviews and Results](https://github.com/DECO3500-8-24/8.24/wiki/Interviews-and-Results)
 
+[Personas](https://github.com/DECO3500-8-24/8.24/wiki/Personas)
+
 ## Proposal
 [Concept Proposal](https://github.com/DECO3500-8-24/8.24/wiki/Concept-Proposal)
 
