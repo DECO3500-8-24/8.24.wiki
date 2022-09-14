@@ -35,3 +35,5 @@
 [Initial Pitch](https://github.com/DECO3500-8-24/8.24/wiki/Initial-pitch)
 
 [Low Fidelity Prototype](https://github.com/DECO3500-8-24/8.24/wiki/Low-Fidelity-Prototype)
+
+[Functional Structure Diagram](https://github.com/DECO3500-8-24/8.24/wiki/Functional-Structure-Diagram)
