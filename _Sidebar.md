@@ -17,7 +17,7 @@
 
 ## User Research
 
-[Observation] 
+[Observation](https://github.com/DECO3500-8-24/8.24/wiki/Observation)
 
 [Particaipant Information Sheet](https://github.com/DECO3500-8-24/8.24/wiki/Particaipant-Information-Sheet)
 
