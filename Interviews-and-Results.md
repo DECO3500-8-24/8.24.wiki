@@ -35,7 +35,7 @@ Do you think the use of social media will have a positive or negative impact on 
 
 ## 2. Interview Results
 
-**Anderson Dave **
+**Participant A**
 
 Q1 : I have a 15 years old boy and a 5 years old girl.
 
