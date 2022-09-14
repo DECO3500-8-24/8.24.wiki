@@ -9,7 +9,7 @@
 The impact of social media on families
 
 **Researcher(s):**
-Chuyu Liu, Jiamin Qi,  Shiheng Qi, Bin Tang, Xinzi Zhuang
+Chuyu Liu, Jiamin Qi,  Shiheng Qi, Bin Tang, Yingzi Zhuang
 
 Thank you for your interest in participating in this research project. Please read the following information about the project.so that you can decide whether you would like to take part in this research. Please feel free to ask any questions you might have about our involvement in the project.
 If you decide to participate in this research, please keep in mind that your participation is voluntary. If you do not wish to take part, you do not have to. If you decide to take part and later change your mind, you are free to stop at any time, and you would not need to give any explanation for your decision to stop participating. If you choose to stop participating, your data will not be used in the research. 
