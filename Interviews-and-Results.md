@@ -76,11 +76,15 @@ Q7: If parents could understand my use of social media, it would reduce a lot of
 ## 3. Insights
 Parents
 
-* Parents don't object to their children's social media use, but think it needs to be controlled over time
-* Parents feel that their child's prolonged use of social media is causing a lack of interaction between families
-* Communication between children and parents is difficult to resolve problems caused by technology addiction
+* Parents don't object to their children's social media use, but think it needs to be controlled over time.
+* Parents feel that their child's prolonged use of social media is causing a lack of interaction between families.
+* Communication between children and parents is difficult to resolve problems caused by technology addiction.
+* Excessive addiction to social media can lead to greater family conflicts.
 
 Children
 
-* Children believe that using social media is their own freedom
-* Children use social media for the purpose of connecting with classmates or friends
+* Children believe that using social media is their own freedom.
+* Children use social media for the purpose of connecting with classmates or friends.
+* Social media gives children a platform to speak freely.
+* Sometimes children may not notice potential family conflicts.
+
