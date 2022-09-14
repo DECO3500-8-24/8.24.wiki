@@ -52,6 +52,10 @@ https://www.reddit.com/r/Advice/comments/wb73jz/i_got_my_phone_confiscated_recen
 ### [fuck quarantine, fuck my parents, fuck everythinghggggg]
 https://www.reddit.com/r/selfharm/comments/g2it6r/fuck_quarantine_fuck_my_parents_fuck/
 
-Simple and rough control is easy to cause children's rebellious psychology, especially for adolescent children
+
+### [traaaaaaannnnnnnnnns | Image | "Idk why I made this crap... Please confiscate my phone now"]
+https://www.reddit.com/r/TranscribersOfReddit/comments/ezcwh8/traaaaaaannnnnnnnnns_image_idk_why_i_made_this/
+
+Simple and rough control is easy to cause children's rebellious psychology, especially for adolescent children. Howver, some of them will ask for those simple way like confiscating phone if they are already awared of the disadavantages of social addiction like insomnia.
 
 
