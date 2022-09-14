@@ -53,6 +53,7 @@ Q7 : Really ? If this could be achieve, it would reduce a lot of problems in fam
 
 Q8 : This may be a serious problem for today’s young people. Maybe many families have the same trouble as me. Social media does bring a lot of convenience, but it will ruin childs lives to indulge in social networks.
 
-Parents do not oppose children's use of social software, but think that time control is required
-Parents feel that children's prolonged use of social media makes families less fun
-Difficulty in solving problems caused by technology addiction through communication between children and parents
+## 3. Insights
+* Parents don't object to their children's social media use, but think it needs to be controlled over time
+* Parents feel that their child's prolonged use of social media is causing a lack of interaction between families
+* Communication between children and parents is difficult to resolve problems caused by technology addiction
