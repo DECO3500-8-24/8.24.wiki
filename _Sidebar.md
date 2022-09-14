@@ -17,13 +17,13 @@
 
 ## User Research
 
-[Observation](https://github.com/DECO3500-8-24/8.24/wiki/Observation)
-
 [Particaipant Information Sheet](https://github.com/DECO3500-8-24/8.24/wiki/Particaipant-Information-Sheet)
 
 [Consent Form](https://github.com/DECO3500-8-24/8.24/wiki/Consent-form)
 
 [Interviews and Results](https://github.com/DECO3500-8-24/8.24/wiki/Interviews-and-Results)
+
+[Observation](https://github.com/DECO3500-8-24/8.24/wiki/Observation)
 
 [Personas](https://github.com/DECO3500-8-24/8.24/wiki/Personas)
 
