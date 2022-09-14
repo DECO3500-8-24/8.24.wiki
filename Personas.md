@@ -16,8 +16,9 @@ Children don't want to lose their social network, but at the same time they lose
 # Children:
 12-14 years old, 8-10 hours a day online.
 
-Users need
+Users need:
 Think social media takes a lot of time
 
-Pain points
+Pain points:
 Need social media to connect with classmates or friends
+![WX20220914-142510@2x](https://user-images.githubusercontent.com/111934096/190059283-48120012-5de5-4115-bc77-d9a77ee73031.png)
