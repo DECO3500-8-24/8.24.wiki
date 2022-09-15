@@ -59,7 +59,7 @@ Q8 : This may be a serious problem for today’s young people. Maybe many famili
 
 **Participant B**
 
-Q1: I am 17 years old.
+Q1: I am 15 years old.
 
 Q2: I most use the Instagram, emm, i I don't know the exact time, maybe 7 hours in week, I will continue to use Instagram to keep in touch with my friends after school, and it will be longer if in weekend.
 
