@@ -17,3 +17,10 @@ Our first observation will take place at City Myer on Sep 8 at 3pm.
 = Update. Sep 14
 (https://user-images.githubusercontent.com/111934096/190116258-d8f12c25-bbeb-4743-9f59-35684151d2ef.png)
 
+= Update. Sep 19
+This week we focus on interviewing and determining the functionality of the software. We chose to conduct random interviews at the door of church last weekend because we felt that churchgoers would be more patient and improve our odds of success. We interviewed 4 parents and 2 children in total, and finally uploaded the most meaningful chat transcripts to GitHub. Interestingly, we originally planned to interview Ben on Wednesday, but he didn't attend Wednesday's class, which forced us to postpone our plans until next week.
+
+In addition, we had several discussions on the functional issues of the software, and finally determined the general direction. We will mainly implement remote time control of social media, and some restrictions on social software, such as changing the font size, blocking some keywords, etc.
+
+Unfortunately, we were not able to present all our ideas in the last pre. Our main creative ideas are not recognized by teachers. Teachers do not agree with us on the impact social media can have on families, and we lack evidence that reducing social media use can improve family relationships. We will read more literature in the future and use more data to prove that this software is feasible.
+
