@@ -73,6 +73,41 @@ Q6: I don't know how social media affects the family, maybe it's easier to share
 
 Q7: If parents could understand my use of social media, it would reduce a lot of conflict. They always thought I was wasting a lot of time chatting with friends online. I enjoy sharing things with friends, it helps me understand what's going on. Parents should not restrict my use of social media.
 
+**Participant C**
+Parents:
+Q1: Yes，I have a nine year old son
+
+Q2:Yes, he uses the YouTube software on his phone a lot, he likes to watch some videos and also learns to make and publish videos by himself.
+
+Q3:We negotiated a rule with him that he could use his phone for an hour a day.
+
+Q4:We don't want him to use social software, but we can't stop him because there are many courses that use the Internet, so we want him to use the Internet more for learning than social media.
+
+Q5:At present, it will only affect the generation gap between the children and us. The impact on the family is that there will be some problems in communication.
+
+Q6:Watch some fun and useful videos on YouTube
+
+Q7:Reducing eye use, and more to go out to participate in activities
+
+Q8:Reduce communication, know too much
+
+
+Children:
+Q1:9
+
+Q2:YouTube 1hr
+
+Q3:Earning money
+
+Q4:No
+
+Q5:Music
+
+Q6:Good
+
+Q7:No
+
+Q8:Positive, can share videos
 ## 3. Insights
 Parents
 
