@@ -113,6 +113,7 @@ Q6: We prohibit them from contacting strangers in any form through social media,
 Q7: You can't look at your mobile phone when you eat, and you can't take your mobile phone with you when you go to bed. They will put the mobile phone away and give it to us until you can use it next time. I don't think the conflict in our family is caused by social media. Because of the breadth of the Internet, you can browse any information on the Internet, and some negative information can have a serious impact on children.
 
 Summarize: 
+
 Thanks to good family communication, excessive use of social media is not a problem for their family, but it also reflects other problems underlying social media, such as unhealthy online messaging. In the future, this will be the functional direction of our implementation.
 
 ### Children
@@ -132,6 +133,10 @@ Q5: Social media has brought a lot of convenience. In the past, I wanted to chat
 Q6: I don't know how social media affects the family, maybe it's easier to share the daily.
 
 Q7: If parents could understand my use of social media, it would reduce a lot of conflict. They always thought I was wasting a lot of time chatting with friends online. I enjoy sharing things with friends, it helps me understand what's going on. Parents should not restrict my use of social media.
+
+Summarize: 
+
+It's a great tool for a child to show their views on social media from different angles, but we can see in the conversation that he may not recognize the problem. Children of this age lack sufficient self-awareness and, to a certain extent, exclude parental help, which requires a gentler approach.
 
 **Participant F**
 
@@ -166,6 +171,10 @@ Q5: How can I say this? I have hardly left social media for as long as I can rem
 Q6: My parents sometimes contact clients frequently over dinner, which makes me feel neglected.
 
 Q7:  Both, I guess. Social media allows my parents to reach out to me whenever they want. However, we both spend a lot of time on social media. On weekends, I would actually want my parents to take me hiking or fishing or something like that.
+
+Summarize: 
+
+Because of various factors, this family has more connections with social media, which leads to both parents and children immersed in their own online world. The family needs more communication to bond. When parents don't show how to use social media properly, it's easy for teens to become addicted to inappropriate use, which makes things worse.
 
 
 
