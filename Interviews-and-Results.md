@@ -55,27 +55,8 @@ Q7 : Really ? If this could be achieve, it would reduce a lot of problems in fam
 
 Q8 : This may be a serious problem for today’s young people. Maybe many families have the same trouble as me. Social media does bring a lot of convenience, but it will ruin childs lives to indulge in social networks.
 
-### Children
-
 **Participant B**
 
-Q1: I am 15 years old.
-
-Q2: I most use the Instagram, emm, i I don't know the exact time, maybe 7 hours in week, I will continue to use Instagram to keep in touch with my friends after school, and it will be longer if in weekend.
-
-Q3: Mainly to connect with friends. Most of the time I use it is messaging with my friends, someone I know online and someone I can see in real life, such as school classmates. Include friends who play basketball together, and we occasionally make basketball reservations through social media Contest. In addition, I browse my friends' posts on Instagram, like some photos, and screenshots.
-
-Q4: I don't use social media to communicate with my parents because it's stupid. If there is something important to communicate with them, why not say it face to face? I don't usually share my daily routine with my parents, they always don't understand what I am interested in. The most talked about question is probably what is dinner.
-
-Q5: Social media has brought a lot of convenience. In the past, I wanted to chat with my friends only by phone or in person, which was troublesome and time-consuming. Now friends can share the things they want to share through the software, and the time to solve the problem is shortened, which is very good, and I like this way very much. In addition, social software has also allowed me to meet more friends. On the Internet, the other party will not know who I am, and I can share things that I usually don’t dare to say. This makes me feel more like myself.
-
-Q6: I don't know how social media affects the family, maybe it's easier to share the daily.
-
-Q7: If parents could understand my use of social media, it would reduce a lot of conflict. They always thought I was wasting a lot of time chatting with friends online. I enjoy sharing things with friends, it helps me understand what's going on. Parents should not restrict my use of social media.
-
-**Participant C**
-
-### Parents:
 Q1: Yes，I have a nine year old son
 
 Q2:Yes, he uses the YouTube software on his phone a lot, he likes to watch some videos and also learns to make and publish videos by himself.
@@ -93,7 +74,25 @@ Q7:Reducing eye use, and more to go out to participate in activities
 Q8:Reduce communication, know too much
 
 
-### Children:
+### Children
+
+**Participant C**
+
+Q1: I am 12 years old.
+
+Q2: I most use the Instagram, emm, i I don't know the exact time, maybe 7 hours in week, I will continue to use Instagram to keep in touch with my friends after school, and it will be longer if in weekend.
+
+Q3: Mainly to connect with friends. Most of the time I use it is messaging with my friends, someone I know online and someone I can see in real life, such as school classmates. Include friends who play basketball together, and we occasionally make basketball reservations through social media Contest. In addition, I browse my friends' posts on Instagram, like some photos, and screenshots.
+
+Q4: I don't use social media to communicate with my parents because it's stupid. If there is something important to communicate with them, why not say it face to face? I don't usually share my daily routine with my parents, they always don't understand what I am interested in. The most talked about question is probably what is dinner.
+
+Q5: Social media has brought a lot of convenience. In the past, I wanted to chat with my friends only by phone or in person, which was troublesome and time-consuming. Now friends can share the things they want to share through the software, and the time to solve the problem is shortened, which is very good, and I like this way very much. In addition, social software has also allowed me to meet more friends. On the Internet, the other party will not know who I am, and I can share things that I usually don’t dare to say. This makes me feel more like myself.
+
+Q6: I don't know how social media affects the family, maybe it's easier to share the daily.
+
+Q7: If parents could understand my use of social media, it would reduce a lot of conflict. They always thought I was wasting a lot of time chatting with friends online. I enjoy sharing things with friends, it helps me understand what's going on. Parents should not restrict my use of social media.
+
+**Participant D**
 
 Q1:9
 
