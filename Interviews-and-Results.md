@@ -94,6 +94,10 @@ Q7: It was hard for me to predict this change. Maybe I will have more face-to-fa
 
 Q8: Social media abuse takes up a lot of time for family members and leaves us without communication and interaction with each other.
 
+**Summarize:**
+
+Social media has seriously affected the family, they have tried and failed to change, and it has taken up time that belongs to family communication, which makes it harder to change.
+
 **Participant D**
 
 Q1: Yes, I am married and I have three children, boys aged 17 and 11, and a girl aged 14.
@@ -108,7 +112,8 @@ Q6: We prohibit them from contacting strangers in any form through social media,
 
 Q7: You can't look at your mobile phone when you eat, and you can't take your mobile phone with you when you go to bed. They will put the mobile phone away and give it to us until you can use it next time. I don't think the conflict in our family is caused by social media. Because of the breadth of the Internet, you can browse any information on the Internet, and some negative information can have a serious impact on children.
 
-
+**Summarize: **
+Thanks to good family communication, excessive use of social media is not a problem for their family, but it also reflects other problems underlying social media, such as unhealthy online messaging. In the future, this will be the functional direction of our implementation.
 
 ### Children
 
