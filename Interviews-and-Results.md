@@ -178,7 +178,7 @@ Children
 * Children replace face-to-face social interaction with online social networking.
 * Children can make more friends on social media, but it can lead to bigger problems.
 
-###4. Results
+## 4. Results
 
 In our interviews, about half of the interviewees had more family conflicts caused by excessive use of social media. During the communication, we found that 86.6% of these teenagers had sleep problems, such as frequent insomnia or staying up late. . This affects daily life, and some interviewees revealed that they occasionally experience irritable moods and even headaches in their lives. There are times when these emotions have nowhere to vent and eventually turn into arguments with parents.
 
