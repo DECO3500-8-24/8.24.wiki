@@ -127,6 +127,22 @@ Q6:Good
 Q7:No
 
 Q8:Positive, can share videos
+
+**Participant F**
+Q1: 11 years old.
+
+Q2: insta, twitter, wechat, etc. It's an exaggeration to say that my screen usage is 11 hours a day.
+
+Q3: Chatting with classmates, or learning about the latest hot fashion.
+
+Q4: I use social media to communicate with my parents, but only for essential communication. For example, "I'm coming home from school now".
+
+Q5: How can I say this? I have hardly left social media for as long as I can remember. It's hard for me to say what my life would be like without social media.
+
+Q6: My parents sometimes contact clients frequently over dinner, which makes me feel neglected.
+
+Q7:  Both, I guess. Social media allows my parents to reach out to me whenever they want. However, we both spend a lot of time on social media. On weekends, I would actually want my parents to take me hiking or fishing or something like that.
+
 ## 3. Insights
 Parents
 
