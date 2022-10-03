@@ -55,6 +55,10 @@ Q7 : Really ? If this could be achieve, it would reduce a lot of problems in fam
 
 Q8 : This may be a serious problem for today’s young people. Maybe many families have the same trouble as me. Social media does bring a lot of convenience, but it will ruin childs lives to indulge in social networks.
 
+**Summarize:** 
+
+The family is slowly being destroyed by social media. Adolescents find it difficult to communicate with their parents, which can exacerbate conflicts between families. Apparently, they didn't figure out how to communicate better. There are times when a hard device lock may work better, which may be more conflicting at first, but it's a good way to go in the long run.
+
 **Participant B**
 
 Q1: Yes，I have a nine year old son
