@@ -90,11 +90,25 @@ Q7: It was hard for me to predict this change. Maybe I will have more face-to-fa
 
 Q8: Social media abuse takes up a lot of time for family members and leaves us without communication and interaction with each other.
 
+**Participant D**
+
+Q1: Yes, I am married and I have three children, boys aged 17 and 11, and a girl aged 14.
+
+Q2: My 17-year-old boy doesn't use social media, mainly the other two. They only use dicord and Facebook, and they use discord to chat with their friends while playing games. In addition, they only use Facebook's chat function and don't actively browse videos.
+
+Q3: About 2 hours to 3 hours, we will control the time they use social media, and limit some specific time not to play mobile phones.
+
+Q5: I think browsing social media without purpose is a waste of their time. I hope they can use social media to do more valuable things like read the news and learn life skills like cooking. I'm not bothered by the fact that they use social networks for too long, we actively limit their time. But we often get into arguments over what we're browsing, and our daughter wants to be able to watch videos on YouTube because all of her friends can watch it, but our family doesn't allow it at this time.
+
+Q6: We prohibit them from contacting strangers in any form through social media, including sending messages and leaving messages. Personal privacy cannot be shared on social media. We communicated with them to let them know that these restrictions are to protect them. They finally agreed to our request. There is a parental lock on their mobile phone, and they need to enter a password before downloading the software. When downloading, there will be information passed to the parent's mobile phone, and we will know what software they have downloaded.
+
+Q7: You can't look at your mobile phone when you eat, and you can't take your mobile phone with you when you go to bed. They will put the mobile phone away and give it to us until you can use it next time. I don't think the conflict in our family is caused by social media. Because of the breadth of the Internet, you can browse any information on the Internet, and some negative information can have a serious impact on children.
+
 
 
 ### Children
 
-**Participant D**
+**Participant E**
 
 Q1: I am 12 years old.
 
@@ -110,7 +124,7 @@ Q6: I don't know how social media affects the family, maybe it's easier to share
 
 Q7: If parents could understand my use of social media, it would reduce a lot of conflict. They always thought I was wasting a lot of time chatting with friends online. I enjoy sharing things with friends, it helps me understand what's going on. Parents should not restrict my use of social media.
 
-**Participant E**
+**Participant F**
 
 Q1:9
 
@@ -128,7 +142,8 @@ Q7:No
 
 Q8:Positive, can share videos
 
-**Participant F**
+**Participant G**
+
 Q1: 11 years old.
 
 Q2: insta, twitter, wechat, etc. It's an exaggeration to say that my screen usage is 11 hours a day.
@@ -143,18 +158,7 @@ Q6: My parents sometimes contact clients frequently over dinner, which makes me 
 
 Q7:  Both, I guess. Social media allows my parents to reach out to me whenever they want. However, we both spend a lot of time on social media. On weekends, I would actually want my parents to take me hiking or fishing or something like that.
 
-**Participant G**
-Q1: Yes, I am married and I have three children, boys aged 17 and 11, and a girl aged 14.
 
-Q2: My 17-year-old boy doesn't use social media, mainly the other two. They only use dicord and Facebook, and they use discord to chat with their friends while playing games. In addition, they only use Facebook's chat function and don't actively browse videos.
-
-Q3: About 2 hours to 3 hours, we will control the time they use social media, and limit some specific time not to play mobile phones.
-
-Q5: I think browsing social media without purpose is a waste of their time. I hope they can use social media to do more valuable things like read the news and learn life skills like cooking. I'm not bothered by the fact that they use social networks for too long, we actively limit their time. But we often get into arguments over what we're browsing, and our daughter wants to be able to watch videos on YouTube because all of her friends can watch it, but our family doesn't allow it at this time.
-
-Q6: We prohibit them from contacting strangers in any form through social media, including sending messages and leaving messages. Personal privacy cannot be shared on social media. We communicated with them to let them know that these restrictions are to protect them. They finally agreed to our request. There is a parental lock on their mobile phone, and they need to enter a password before downloading the software. When downloading, there will be information passed to the parent's mobile phone, and we will know what software they have downloaded.
-
-Q7: You can't look at your mobile phone when you eat, and you can't take your mobile phone with you when you go to bed. They will put the mobile phone away and give it to us until you can use it next time. I don't think the conflict in our family is caused by social media. Because of the breadth of the Internet, you can browse any information on the Internet, and some negative information can have a serious impact on children.
 
 ## 3. Insights
 Parents
