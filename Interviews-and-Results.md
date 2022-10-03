@@ -73,10 +73,28 @@ Q7:Reducing eye use, and more to go out to participate in activities
 
 Q8:Reduce communication, know too much
 
+**Participant C**
+
+Q1: I have an 11-year-old boy.
+
+Q2: He will use social media, like insta, WeChat and so on. There may be some apps that are more popular among Gen Z, but I'm not sure.
+
+Q3: I'm not sure about the time at school, but at home, he hardly leaves social media except for sleeping.
+Q4: It's his freedom to do what he wants, and I don't want to interfere too much.
+
+Q5: Social media makes it easier for family members to connect with each other, for example, I can always find my son on wechat. However, I have to say that my child's prolonged use of social media can make communication between family members less frequent. He would spend a lot of time updating his friends while maintaining only the most basic communication with me.
+
+Q6: Well, I have tried to prohibit my kids from using their phones at dinner. However, I myself often had to use my phone to contact necessary clients at dinner due to work demands. This practice quickly caused resentment in my child, who was thirsty for fairness. So, about a week after the ban was imposed, we reverted to our old pattern.
+
+Q7: It was hard for me to predict this change. Maybe I will have more face-to-face interaction with my son. However, I'm honestly not sure what I can do specifically with my children to enhance their relationship.
+
+Q8: Social media abuse takes up a lot of time for family members and leaves us without communication and interaction with each other.
+
+
 
 ### Children
 
-**Participant C**
+**Participant D**
 
 Q1: I am 12 years old.
 
@@ -92,7 +110,7 @@ Q6: I don't know how social media affects the family, maybe it's easier to share
 
 Q7: If parents could understand my use of social media, it would reduce a lot of conflict. They always thought I was wasting a lot of time chatting with friends online. I enjoy sharing things with friends, it helps me understand what's going on. Parents should not restrict my use of social media.
 
-**Participant D**
+**Participant E**
 
 Q1:9
 
