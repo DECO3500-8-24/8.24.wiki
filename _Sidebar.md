@@ -38,4 +38,4 @@
 
 [Functional Structure Diagram](https://github.com/DECO3500-8-24/8.24/wiki/Functional-Structure-Diagram)
 
-[Prototype Design] ()
+[Prototype Design] (https://github.com/DECO3500-8-24/8.24/wiki/Prototype-Design)
