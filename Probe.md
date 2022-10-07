@@ -11,6 +11,12 @@ By analysing the probe results, it was absolutely clear that most of the childre
 The values that can be summarized from the collected data are as follows:
 ![WX20221007-155143@2x](https://user-images.githubusercontent.com/111934096/194477171-6fbcac22-1292-478f-9dd0-85236ec8321f.png)
 
+From the probes, it was difficult for the design team to draw a direct relationship between social media and family interactions. However, a more direct finding was that, outside of daily activities such as sleeping and eating, most participants' day was largely taken up by social media and going out with friends, resulting in them spending less time with family members.
+
+However, given the values of the children as summarised above, it is not advisable to force children to disengage socially. Therefore, it became a difficult design challenge to maintain a balance between the children's relationships with friends and family. Apart from bedtime, the team's design space lay in how to facilitate interaction between family members during mealtime.
+
+Through observation, we found that many families often lack the necessary communication due to heavy use of social media, even during meal times, see [Observation]( https://github.com/DECO3500-8-24/8.24/wiki/Observation). Therefore, one of the team's design goals was how to get children and family members to put down their phones and interact with family members. The first thing to be considered was a reward mechanism where children or family members could create wish lists through the app. If a member of the family is not on their phone during mealtime they can ask other members to fulfil a wish for them. Through rewards, the child or parent can be more motivated to complete the task of quitting the phone.
+
 
 
 ## 3. Appendix
