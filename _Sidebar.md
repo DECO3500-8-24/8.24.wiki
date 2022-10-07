@@ -25,6 +25,8 @@
 
 [Observation](https://github.com/DECO3500-8-24/8.24/wiki/Observation)
 
+[Probe](https://github.com/DECO3500-8-24/8.24/wiki/Probe)
+
 [Personas](https://github.com/DECO3500-8-24/8.24/wiki/Personas)
 
 ## Proposal
