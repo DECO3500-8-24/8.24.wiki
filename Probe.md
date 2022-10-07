@@ -9,6 +9,8 @@ The purpose of the probe was to find out how the children allocated their time o
 By analysing the probe results, it was absolutely clear that most of the children neglected to interact with family members in their lives. The vast majority listed time with friends in their time planner, while almost none mentioned the connection with family members.
 
 The values that can be summarized from the collected data are as follows:
+![WX20221007-155143@2x](https://user-images.githubusercontent.com/111934096/194477171-6fbcac22-1292-478f-9dd0-85236ec8321f.png)
+
 
 
 ## 3. Appendix
