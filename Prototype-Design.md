@@ -2,8 +2,6 @@ https://www.figma.com/file/0MVH8UkuWNVxiRZnxYKN8y/Untitled?node-id=0%3A1
 
 # First Round of User test -- Think Aloud
 
-***
-
 ## Testing Goal
 
 
