@@ -44,5 +44,7 @@ After analysising the results of first round of prototype as well as more user r
 
 # High Fidelity Prototype
 https://www.figma.com/proto/0MVH8UkuWNVxiRZnxYKN8y/Untitled?node-id=52%3A5&scaling=scale-down&page-id=0%3A1&starting-point-node-id=52%3A5&show-proto-sidebar=1
+![Kid End](https://user-images.githubusercontent.com/112601624/194741987-9bb6b389-5f40-4feb-b7c4-2107b41663f4.png)
+
 
 #Heuristic Evaluation
