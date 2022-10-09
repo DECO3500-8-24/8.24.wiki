@@ -40,6 +40,4 @@
 
 [Functional Structure Diagram](https://github.com/DECO3500-8-24/8.24/wiki/Functional-Structure-Diagram)
 
-[Prototype Design](https://github.com/DECO3500-8-24/8.24/wiki/Prototype-Design)
-
-[User Test Round 1](https://github.com/DECO3500-8-24/8.24/wiki/User-Test-Round-1---Think-Aloud)
+[Prototype Design & Evaluation](https://github.com/DECO3500-8-24/8.24/wiki/Prototype-Design)
