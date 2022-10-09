@@ -1,6 +1,8 @@
-https://www.figma.com/file/0MVH8UkuWNVxiRZnxYKN8y/Untitled?node-id=0%3A1
+# First Version of Low Fidelity Prototype
 
-# First Round of User test -- Think Aloud
+https://www.figma.com/proto/0MVH8UkuWNVxiRZnxYKN8y/Untitled?node-id=68%3A5&scaling=scale-down&page-id=0%3A1&starting-point-node-id=68%3A5&show-proto-sidebar=1
+
+# User test Round 1-- Think Aloud
 
 ## Testing Goal
 
@@ -27,3 +29,9 @@ Process:
 ## Testing Record
 
 ![1665025981497](https://user-images.githubusercontent.com/112601624/194205798-3e90a3d6-cd16-4fe3-add1-7ec1f88dab6b.png)
+
+## Result Analysis
+* All the kids in the test felt uncomfortable when their phones were locked without informing.
+* Some of the kids found changing interface was fun and regarded it as a challenge rather than putting down their phone.
+* Even though parents were happy when they lock their kids'phones, some of them were afraid of kids' getting angry.
+* Most of the parents believed that message function was useless in this app, because they have already had so many message software.
