@@ -178,7 +178,7 @@ Because of various factors, this family has more connections with social media, 
 
 
 
-## 3. Insights
+## 3. Analysis & Insights
 Parents
 
 * Parents don't object to their children's social media use, but think it needs to be controlled over time.
