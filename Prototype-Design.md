@@ -38,12 +38,12 @@ Process:
 
 
 # Second Version of Low Fidelity Prototype
-https://www.figma.com/proto/0MVH8UkuWNVxiRZnxYKN8y/Untitled?node-id=90%3A166&scaling=scale-down&page-id=0%3A1&starting-point-node-id=90%3A166&show-proto-sidebar=1
+https://www.figma.com/proto/0MVH8UkuWNVxiRZnxYKN8y/Untitled?node-id=98%3A967&scaling=min-zoom&page-id=98%3A303&starting-point-node-id=98%3A967
 
 After analysising the results of first round of prototype as well as more user research done by the team, we redesign a new function about rebond party for families when they are getting union. We also deleted the function of message, which only praises the kids by simple words, and the encourage mechanism of the application will be dreamlist set by the users themselves. We also plan to add a inform window for kids' end to allow them accept or decline the management by their parents. 
 
 # High Fidelity Prototype
-https://www.figma.com/proto/0MVH8UkuWNVxiRZnxYKN8y/Untitled?node-id=52%3A5&scaling=scale-down&page-id=0%3A1&starting-point-node-id=52%3A5&show-proto-sidebar=1
+https://www.figma.com/proto/0MVH8UkuWNVxiRZnxYKN8y/Untitled?node-id=98%3A977&scaling=min-zoom&page-id=98%3A976&starting-point-node-id=98%3A977
 ![Kid End](https://user-images.githubusercontent.com/112601624/194741987-9bb6b389-5f40-4feb-b7c4-2107b41663f4.png)
 
 
