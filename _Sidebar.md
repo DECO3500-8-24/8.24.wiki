@@ -21,11 +21,11 @@
 
 [Consent Form](https://github.com/DECO3500-8-24/8.24/wiki/Consent-form)
 
-[Interviews and Results](https://github.com/DECO3500-8-24/8.24/wiki/Interviews-and-Results)
+[Interviews and Result Analysis](https://github.com/DECO3500-8-24/8.24/wiki/Interviews-and-Results-Analysis)
 
-[Observation](https://github.com/DECO3500-8-24/8.24/wiki/Observation)
+[Observation and Result Analysis](https://github.com/DECO3500-8-24/8.24/wiki/Observation)
 
-[Probe](https://github.com/DECO3500-8-24/8.24/wiki/Probe)
+[Probe and Result Analysis](https://github.com/DECO3500-8-24/8.24/wiki/Probe)
 
 [Personas](https://github.com/DECO3500-8-24/8.24/wiki/Personas)
 
