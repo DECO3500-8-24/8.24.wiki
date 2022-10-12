@@ -23,6 +23,8 @@
 
 [Interviews and Result Analysis](https://github.com/DECO3500-8-24/8.24/wiki/Interviews-and-Results-Analysis)
 
+[Process](https://github.com/DECO3500-8-24/8.24/wiki/Process)
+
 [Observation and Result Analysis](https://github.com/DECO3500-8-24/8.24/wiki/Observation)
 
 [Probe and Result Analysis](https://github.com/DECO3500-8-24/8.24/wiki/Probe)
