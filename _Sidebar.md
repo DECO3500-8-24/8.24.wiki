@@ -40,6 +40,8 @@
 
 [Low Fidelity Prototype in proposal](https://github.com/DECO3500-8-24/8.24/wiki/Low-Fidelity-Prototype)
 
+[Kickstarter Video](https://github.com/DECO3500-8-24/8.24/wiki/Kickstarter-Video)
+
 [Poster](https://github.com/DECO3500-8-24/8.24/wiki/poster)
 
 [Functional Structure Diagram](https://github.com/DECO3500-8-24/8.24/wiki/Functional-Structure-Diagram)
