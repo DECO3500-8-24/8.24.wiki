@@ -17,10 +17,11 @@ Do nothing
 ***
 
 **Jiamin Qi**
-
+* Particaipant Information Sheet
+* Consent Form
 * Part of the Interviews
 * Probe and Result Analysis
-* Personas（Parents）
+* Personas（Kids）
 * Video Editing
 
 
