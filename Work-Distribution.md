@@ -18,7 +18,11 @@ Do nothing
 
 **Jiamin Qi**
 
-Do nothing
+* Part of the Interviews
+* Probe and Result Analysis
+* Personas（Parents）
+* Video Editing
+
 
 ***
 
