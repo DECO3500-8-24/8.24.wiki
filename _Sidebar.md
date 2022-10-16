@@ -5,6 +5,8 @@
 
 [Communication Agreement](https://github.com/DECO3500-8-24/8.24/wiki/Communication-Agreement)
 
+[Work Distribution](https://github.com/DECO3500-8-24/8.24/wiki/Work-Distribution)
+
 ## Journal
 [Weekly Journal](https://github.com/DECO3500-8-24/8.24/wiki/Journal)
 
