@@ -23,7 +23,7 @@ Do nothing
 * Part of the Interviews
 * Probe and Result Analysis
 * Personas（Kids）
-* Video Editing
+* Kickstarter Video Editing
 
 
 ***
