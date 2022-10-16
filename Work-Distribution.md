@@ -12,7 +12,10 @@ Do nothing
 
 **Chuyu Liu**
 
-Do nothing
+* Domain & problem space
+* Part of the Interviews
+* Personas（Parent）
+* Poster
 
 ***
 
