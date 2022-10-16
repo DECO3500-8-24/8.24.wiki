@@ -17,6 +17,9 @@ How would interactions between members of your family change if your child reduc
 
 How do you think technology addiction affects family relationships?
 
+***
+
+
 ### Children:
 
 How old are you?
@@ -115,6 +118,8 @@ Q7: You can't look at your mobile phone when you eat, and you can't take your mo
 Summarize: 
 
 Thanks to good family communication, excessive use of social media is not a problem for their family, but it also reflects other problems underlying social media, such as unhealthy online messaging. In the future, this will be the functional direction of our implementation.
+
+***
 
 ### Children
 
