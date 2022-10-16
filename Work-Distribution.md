@@ -23,5 +23,8 @@ Do nothing
 ***
 
 **Yingzi Zhuang**
-
-Do nothing
+* Digital Ethnography
+* Results Analysis for user research
+* Low-fidelity Prototype
+* Prototype evaluation
+* High-fidelity Prototype
