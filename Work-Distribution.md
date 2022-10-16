@@ -14,7 +14,7 @@ Do nothing
 
 * Domain & problem space
 * Part of the Interviews
-* Personas（Parent）
+* Personas（Parents）
 * Poster
 
 ***
