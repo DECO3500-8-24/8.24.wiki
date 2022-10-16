@@ -17,7 +17,8 @@ Do nothing
 ***
 
 **Jiamin Qi**
-* Particaipant Information Sheet
+* Weekly Journal
+* Participant Information Sheet
 * Consent Form
 * Part of the Interviews
 * Probe and Result Analysis
