@@ -1,6 +1,10 @@
 **Bin Tang**
-
-Do nothing
+*Part of interviews
+*Process 
+*Domain research
+*Kick starter Video dubbing
+*Prototype user test
+*Observation and Result Analysis
 
 ***
 
