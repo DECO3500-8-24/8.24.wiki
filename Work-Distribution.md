@@ -1,10 +1,10 @@
 **Bin Tang**
-*Part of interviews
-*Process 
-*Domain research
-*Kick starter Video dubbing
-*Prototype user test
-*Observation and Result Analysis
+* Part of interviews
+* Process 
+* Domain research
+* Kick starter Video dubbing
+* Prototype user test
+* Observation and Result Analysis
 
 ***
 
