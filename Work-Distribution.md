@@ -1,6 +1,6 @@
 **Bin Tang**
 * Part of interviews
-* Process 
+* part of Process 
 * Domain research
 * Kick starter Video dubbing
 * Prototype user test
@@ -10,7 +10,9 @@
 
 **Shiheng Qi**
 
-Do nothing
+* Part of child interviews
+* Build part of PowerPoint and script
+* Part of process
 
 ***
 
