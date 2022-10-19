@@ -1,9 +1,8 @@
 **Bin Tang**
 * Part of interviews
 * part of Process 
-* Domain research
-* Kick starter Video dubbing
 * Prototype user test
+* Kick starter Video dubbing
 * Observation and Result Analysis
 
 ***
@@ -13,6 +12,7 @@
 * Part of child interviews
 * Build part of PowerPoint and script
 * Part of process
+* Domain research
 
 ***
 
