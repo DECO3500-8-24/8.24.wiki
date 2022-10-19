@@ -2,8 +2,8 @@
 * Part of interviews
 * part of Process 
 * Prototype user test
-* Kick starter Video dubbing
-* Observation and Result Analysis
+* Kickstarter Video dubbing
+* Observation record
 
 ***
 
@@ -12,7 +12,7 @@
 * Part of child interviews
 * Build part of PowerPoint and script
 * Part of process
-* Domain research
+* Observation Result Analysis
 
 ***
 
